@@ -34,6 +34,34 @@ public class App {
         System.out.println("Área: " + c.calcularArea());
         System.out.println("Perímetro: " + c.calcularPerimetro());
 
+        // COCHE DE COMBUSTIÓN
+        System.out.println("\nCOCHE DE COMBUSTIÓN");
+
+        CocheCombustion coche = new CocheCombustion(
+        "Rojo", 4, 4, "Seat Ibiza", "1234ABC", 20);
+
+        System.out.println("\nIntentando mover sin arrancar:");
+        coche.mover();
+
+        System.out.println("\nArrancando motor:");
+        coche.arrancar();
+
+        System.out.println("\nMoviendo varias veces:");
+        coche.mover();
+        coche.mover();
+        coche.mover();
+
+        System.out.println("\nCombustible restante: " + coche.litrosCombustible);
+
+        System.out.println("\nReduciendo combustible a 2 litros...");
+        coche.litrosCombustible = 2;
+
+        System.out.println("\nMoviendo 3 veces más:");
+        coche.mover();
+        coche.mover();
+        coche.mover();
+
+
         sc.close();
     }
 }
